@@ -4,7 +4,7 @@ int main()
 {
     int i;
     float exp[7],total=0, average,min,max;
-    for(i=0;i<7;i++);
+    for(i=0;i<7;i++)
     {
         printf("Enter the Expense For the Day %d:",i+1);
         scanf("%f",&exp[i]);
